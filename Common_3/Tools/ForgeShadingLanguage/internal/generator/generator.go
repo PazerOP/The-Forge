@@ -4,7 +4,7 @@
 package generator
 
 import (
-	"github.com/AuroraSky2048/The-Forge/Common_3/Tools/ForgeShadingLanguage/internal/fsl"
+	"github.com/ConfettiFX/The-Forge/Common_3/Tools/ForgeShadingLanguage/internal/fsl"
 )
 
 // IncludesDir is set at startup to the path containing the header files.

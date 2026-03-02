@@ -14,10 +14,10 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/AuroraSky2048/The-Forge/Common_3/Tools/ForgeShadingLanguage/internal/compiler"
-	"github.com/AuroraSky2048/The-Forge/Common_3/Tools/ForgeShadingLanguage/internal/fsl"
-	"github.com/AuroraSky2048/The-Forge/Common_3/Tools/ForgeShadingLanguage/internal/generator"
-	"github.com/AuroraSky2048/The-Forge/Common_3/Tools/ForgeShadingLanguage/internal/lsp"
+	"github.com/ConfettiFX/The-Forge/Common_3/Tools/ForgeShadingLanguage/internal/compiler"
+	"github.com/ConfettiFX/The-Forge/Common_3/Tools/ForgeShadingLanguage/internal/fsl"
+	"github.com/ConfettiFX/The-Forge/Common_3/Tools/ForgeShadingLanguage/internal/generator"
+	"github.com/ConfettiFX/The-Forge/Common_3/Tools/ForgeShadingLanguage/internal/lsp"
 )
 
 func main() {
